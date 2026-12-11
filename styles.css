@@ -239,3 +239,7 @@ button.member-summary{width:100%;text-align:left;background:none;border:0;color:
   #member-dialog .member-bio .member-education{font-size:.875rem;line-height:1.85;letter-spacing:0;word-break:normal;overflow-wrap:break-word;line-break:strict}
   #member-dialog .member-bio .member-description{white-space:normal}
 }
+
+/* 構成員一覧のアイコンを全員同じ大きさに統一 */
+.member-summary .member-icon{width:96px;height:96px;flex-basis:96px}
+@media(max-width:700px){.member-summary .member-icon{width:72px;height:72px;flex-basis:72px}}
