@@ -56,7 +56,7 @@
     const slides = multiple ? [studioPhotos.at(-1), ...studioPhotos, studioPhotos[0]] : studioPhotos;
     let cursor = multiple ? 1 : 0;
     let sliding = false;
-    gallery.innerHTML = `<div class="studio-carousel" role="group" aria-roledescription="カルーセル" aria-label="現場写真"><div class="studio-track" style="transform:translateX(-${cursor * 100}%)">${slides.map((p, i) => `<div class="studio-slide" aria-hidden="${i !== cursor}"><img src="${escape(p.src)}" alt="${escape(p.alt)}" loading="${i === cursor ? 'eager' : 'lazy'}" draggable="false"></div>`).join('')}</div>${multiple ? '<button class="photo-prev" type="button" data-photo-step="-1" aria-label="前の現場写真へ"><span>prev</span></button><button class="photo-next" type="button" data-photo-step="1" aria-label="次の現場写真へ"><span>next</span></button>' : ''}</div><figcaption><span id="studio-caption" aria-live="polite">${escape(studioPhotos[0].caption)}</span></figcaption>`;
+    gallery.innerHTML = `<div class="studio-carousel" role="group" aria-roledescription="カルーセル" aria-label="現場写真"><div class="studio-track" style="transform:translateX(-${cursor * 100}%)">${slides.map((p, i) => `<div class="studio-slide" aria-hidden="${i !== cursor}"><img src="${escape(p.src)}" alt="${escape(p.alt)}" loading="${i === cursor ? 'eager' : 'lazy'}" draggable="false"></div>`).join('')}</div>${multiple ? '<button class="photo-prev" type="button" data-photo-step="-1" aria-label="前の現場写真へ"><span>prev</span></button><button class="photo-next" type="button" data-photo-step="1" aria-label="次の現場写真へ"><span>next</span></button>' : ''}</div>`;
     const track = gallery.querySelector('.studio-track');
     function finishSlide() {
       if (!sliding) return;
@@ -75,7 +75,6 @@
       cursor += step;
       track.style.transform = `translateX(-${cursor * 100}%)`;
       track.querySelectorAll('.studio-slide').forEach((s, i) => s.setAttribute('aria-hidden', String(i !== cursor)));
-      $('#studio-caption').textContent = studioPhotos[(cursor - 1 + studioPhotos.length) % studioPhotos.length].caption;
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) finishSlide();
     }
     track.addEventListener('transitionend', event => { if (event.target === track && event.propertyName === 'transform') finishSlide(); });

@@ -80,7 +80,7 @@ window.STUDIO_CONTENT = {
       name: '顔面ハプニング',
       role: '映像作家 / ディレクター / カメラマン / スイッチャー / Youtuber / DJ',
       draft: false,
-      photo: 'assets/ganmen-happening-20261212.png',
+      photo: 'assets/ganmen-happening-20261212-v2.png',
       education: 'ビジュアルアーツ専門学校大阪/放送映画学科 卒。',
       profile: '映画的文法を持ち込んだ映像制作を得意としながら、カメラマンやスイッチャーなども担当する。そのほか、自身のYoutubeチャンネルではゲーム解説動画を投稿、DJとしてクラブに立つなど、エンタメを多方面に展開することを目標としている。アニメと特撮が好き。ポケモンはパチリスが好き。',
       selected: [
