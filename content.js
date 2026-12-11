@@ -84,11 +84,11 @@ window.STUDIO_CONTENT = {
       education: 'ビジュアルアーツ専門学校大阪/放送映画学科 卒。',
       profile: '映画的文法を持ち込んだ映像制作を得意としながら、カメラマンやスイッチャーなども担当する。そのほか、自身のYoutubeチャンネルではゲーム解説動画を投稿、DJとしてクラブに立つなど、エンタメを多方面に展開することを目標としている。アニメと特撮が好き。ポケモンはパチリスが好き。',
       selected: [
-        { title: '原口沙輔「祈りニ愛ヲ」 MV', role: '撮影監督' },
         { title: 'GALLERIA × 原口沙輔「Composite Sample Share“After Party”」', role: '配信ディレクター' },
         { title: 'GALLERIA × 原口沙輔「Composite Sample Share 02 “After Party”」', role: '配信ディレクター' },
-        { title: 'CDs「DJs for anywhere 002」', role: '配信ディレクター' },
         { title: '未踏IT人材発掘・育成事業内プロジェクト「ユーザとモノのネットワーク体験を創作するためのARシステム」', role: '発表用映像ディレクター' },
+        { title: '原口沙輔「祈りニ愛ヲ」 MV', role: '撮影監督' },
+        { title: 'CDs「DJs for anywhere 002」', role: '配信ディレクター' },
         { title: 'Youtubeチャンネル「顔面ハプニング【ゲーム解説】」', role: '運営' },
         { title: '短編映画「ゆるり、どんどん、まわりみち」', role: '監督', archive: false }
       ],
