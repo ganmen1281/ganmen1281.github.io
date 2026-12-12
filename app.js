@@ -103,7 +103,7 @@
   }
   function updateAmbient() {
     ambientVideos.forEach(video => {
-      if (!motionPaused && !document.hidden && !dialog.open && !memberDialog.open && visibleVideos.has(video)) {
+      if (!motionPaused && !document.hidden && !dialog.open && !memberDialog.open && (visibleVideos.has(video) || (video === reel && !reel.muted))) {
         if (video.dataset.src && !video.getAttribute('src')) video.src = video.dataset.src;
         video.play().catch(error => {
           if (error.name === 'NotAllowedError' && video === reel && !motionPaused && visibleVideos.has(video)) updateMotionButton(true);
