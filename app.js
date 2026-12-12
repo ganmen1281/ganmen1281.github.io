@@ -30,12 +30,13 @@
   data.members.forEach(member => {
     const creditName = member.creditName ?? member.name;
     [...(member.selected ?? []), ...(member.participations ?? [])].forEach(work => {
+      const creditName = work.creditName ?? member.creditName ?? member.name;
       if (!profileWorkCredits.has(work.title)) profileWorkCredits.set(work.title, []);
       const credits = profileWorkCredits.get(work.title);
       if (!credits.some(c => c.role === work.role && c.name === creditName)) credits.push({role: work.role, name: creditName});
     });
     [...(member.selected ?? []), ...(member.participations ?? [])].filter(work => work.archive !== false).forEach(work => {
-      addArchiveCredit(work.archiveTitle ?? work.title, work.role, creditName);
+      addArchiveCredit(work.archiveTitle ?? work.title, work.role, work.creditName ?? creditName);
     });
   });
   data.works.filter(work => work.published && !work.titleDraft).forEach(work => {

@@ -69,7 +69,7 @@ window.STUDIO_CONTENT = {
   works: [
     { id: 'after-party02', title: 'After Party02', artist: null, video: 'assets/after-party02.mp4', poster: 'assets/after-party02.jpg', sourceLabel: 'kopi-_5.mp4', published: true, participation: 'メンバーの参加作品（制作名義・時期は確認中）', credits: [], note: '正式な作品情報と、実際の担当・担当者名義を確認しています。' },
     { id: 'inori', title: '祈りニ愛ヲ', artist: '里石ユカ', video: 'assets/inori.mp4', poster: 'assets/inori.jpg', sourceLabel: 'kopi-_1.mp4', published: true, participation: 'メンバーの参加作品（制作名義・時期は確認中）', credits: [{ role: '撮影（一部）・機材協力', name: '担当者名義を確認中', confirmed: false }], note: '上記の担当は候補です。正式なクレジットを確認してから確定します。' },
-    { id: 'mawarimichi', title: 'ゆるり、どんどん、まわりみち', artist: null, video: 'assets/mawarimichi.mp4', poster: 'assets/mawarimichi.jpg', sourceLabel: 'kopi-.mp4', published: true, participation: 'メンバーの参加作品（制作時期は確認中）', credits: [{ role: '監督', name: '顔面ハプニング', confirmed: true }], note: '作品の正式表記・公開年など、追加の紹介情報を確認しています。' },
+    { id: 'mawarimichi', title: 'ゆるり、どんどん、まわりみち', artist: null, video: 'assets/mawarimichi.mp4', poster: 'assets/mawarimichi.jpg', sourceLabel: 'kopi-.mp4', published: true, participation: 'メンバーの参加作品（制作時期は確認中）', credits: [{ role: '監督', name: '顔面ハプニング（武木田樹名義）', confirmed: true }], note: '作品の正式表記・公開年など、追加の紹介情報を確認しています。' },
     ...['02', '03', '04', '06', '07'].map(n => ({ id: `work-${n}`, title: `作品名確認中 ${n}`, titleDraft: true, artist: null, video: `assets/work-${n}.mp4`, poster: `assets/work-${n}.jpg`, sourceLabel: `kopi-_${Number(n)}.mp4`, published: true, participation: 'メンバーの参加作品（制作名義・時期は確認中）', credits: [], note: '試作表示です。作品名、公開元、実際の担当・担当者名義を確認しています。' }))
   ],
   // 掲載可能な公開情報のみ追加します。空の場合、news セクションを表示しません。
@@ -86,11 +86,11 @@ window.STUDIO_CONTENT = {
       selected: [
         { title: 'GALLERIA × 原口沙輔「Composite Sample Share“After Party”」', role: '配信ディレクター' },
         { title: 'GALLERIA × 原口沙輔「Composite Sample Share 02 “After Party”」', role: '配信ディレクター' },
-        { title: '未踏IT人材発掘・育成事業内プロジェクト「ユーザとモノのネットワーク体験を創作するためのARシステム」', role: '発表用映像ディレクター' },
+        { title: '未踏IT人材発掘・育成事業内プロジェクト「ユーザとモノのネットワーク体験を創作するためのARシステム」', role: '発表用映像ディレクター', creditName: '顔面ハプニング（武木田樹名義）' },
         { title: '原口沙輔「祈りニ愛ヲ」 MV', role: '撮影監督' },
         { title: 'CDs「DJs for anywhere 002」', role: '配信ディレクター' },
         { title: 'Youtubeチャンネル「顔面ハプニング【ゲーム解説】」', role: '運営' },
-        { title: '短編映画「ゆるり、どんどん、まわりみち」', role: '監督', archive: false }
+        { title: '短編映画「ゆるり、どんどん、まわりみち」', role: '監督', creditName: '顔面ハプニング（武木田樹名義）', archive: false }
       ],
       participations: [
         { title: '京都市勧業館みやこめっせ「BitSummit Drift 2026」', role: '配信管理' },
