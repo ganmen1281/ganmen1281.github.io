@@ -89,7 +89,7 @@ window.STUDIO_CONTENT = {
         { title: '未踏IT人材発掘・育成事業内プロジェクト「ユーザとモノのネットワーク体験を創作するためのARシステム」', role: '発表用映像ディレクター', creditName: '顔面ハプニング（武木田樹名義）' },
         { title: '原口沙輔「祈りニ愛ヲ」 MV', role: '撮影監督' },
         { title: 'CDs「DJs for anywhere 002」', role: '配信ディレクター' },
-        { title: 'Youtubeチャンネル「顔面ハプニング【ゲーム解説】」', role: '運営' },
+        { title: 'Youtubeチャンネル「顔面ハプニング【ゲーム解説】」', role: '運営・ディレクター・編集' },
         { title: '短編映画「ゆるり、どんどん、まわりみち」', role: '監督', creditName: '顔面ハプニング（武木田樹名義）', archive: false }
       ],
       participations: [
