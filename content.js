@@ -48,6 +48,7 @@ window.STUDIO_CONTENT = {
     '京都市勧業館みやこめっせ「BitSummit Drift 2026」': 'https://www.youtube.com/watch?v=AdXBG0xZnwc',
     '里石ユカ公式コンピレーションアルバム「Re:魔法少女【里石ユカコンピXFD】」': 'https://www.youtube.com/watch?v=GTLuBcFgVTw',
     'オーディオ・ヴィジュアルイベント「ozm_sis vol.2」': 'https://www.youtube.com/watch?v=9wEPEcW69kk',
+    'オーディオ・ヴィジュアルイベント「ozm_sis vol.4」': 'https://www.youtube.com/watch?v=oKSoWmUknB8',
     'ゆるり、どんどん、まわりみち': 'https://www.youtube.com/watch?v=UcbopaLTgNQ',
     '短編映画「ゆるり、どんどん、まわりみち」': 'https://www.youtube.com/watch?v=UcbopaLTgNQ',
     'おお阪 in da party 2': 'https://x.com/Quartz_Tea/status/2093315174803673227',
@@ -58,6 +59,7 @@ window.STUDIO_CONTENT = {
   },
   // 動画なしでも掲載できる実績。個人サイトの記事本文で担当を確認したものです。
   additionalWorks: [
+    { title: 'オーディオ・ヴィジュアルイベント「ozm_sis vol.4」', credits: [{role: '撮影', name: '顔面ハプニング'}] },
     { title: 'GALLERIA × 原口沙輔「Composite Sample Share 02 “After Party”」', credits: [{role: '機材協力', name: 'キタ'}] },
     { title: 'おお阪 in da party 2', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2026/08/27/ootuku2.html', credits: [{role: '配信ディレクター', name: '顔面ハプニング'}] },
     { title: 'VS. 山之内厳駿 “全方位型”', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2025/12/09/yamanouchi.html', credits: [{role: 'ビデオディレクター', name: '顔面ハプニング'}, {role: '機材協力', name: 'キタ'}] },
