@@ -165,12 +165,12 @@ button.member-summary{width:100%;text-align:left;background:none;border:0;color:
 .all-works details[open] .archive-toggle:after{display:none}
 .archive-note{max-width:760px;color:var(--muted);font-size:14px;margin:0 0 28px}
 #all-works-list,.archive-credits{list-style:none;padding:0;margin:0}
-.archive-work{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;border-top:1px solid var(--line);padding:24px 0}
-.archive-work h3{font-size:16px;line-height:1.9;overflow-wrap:anywhere}
-.archive-credits li{font-size:14px;line-height:1.9;margin-bottom:4px}
-.archive-credits span{display:inline-block;margin-left:20px;color:var(--muted)}
+.archive-work{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding:12px 0;letter-spacing:-.035em}
+.archive-work h3{align-self:center;font-size:14px;font-weight:400;line-height:1.55;overflow-wrap:anywhere}
+.archive-credits li{font-size:14px;line-height:1.55;margin-bottom:0}
+.archive-credits span{display:inline-block;margin-left:14px;color:var(--muted)}
 .archive-content{padding-bottom:24px}
-@media(max-width:700px){.archive-work{grid-template-columns:1fr;gap:10px;padding:22px 0}.archive-credits span{margin-left:14px}}
+@media(max-width:700px){.archive-work{grid-template-columns:1fr;gap:4px;padding:10px 0}.archive-credits span{margin-left:12px}}
 
 .archive-source{font-size:14px;color:var(--muted);text-decoration:underline;text-underline-offset:4px}.archive-source:hover{color:var(--ink)}
 

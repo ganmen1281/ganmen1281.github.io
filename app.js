@@ -22,6 +22,23 @@
   // プロフィールの実績を共通利用し、同名作品の担当をまとめます。動画素材は不要です。
   const archive = new Map();
   const profileWorkCredits = new Map();
+  const creditRoleOrder = [
+    /ディレクター|^監督$/,
+    /統括|^配信管理|^運営/,
+    /撮影監督/,
+    /撮影|カメラ/,
+    /音声|V出し|編集|スイッチャー/,
+    /出演/,
+    /補助|アシスタント/,
+    /機材協力/
+  ];
+  function creditPriority(credit) {
+    const priority = creditRoleOrder.findIndex(pattern => pattern.test(credit.role));
+    return priority === -1 ? creditRoleOrder.length : priority;
+  }
+  function compareCredits(first, second) {
+    return creditPriority(first) - creditPriority(second);
+  }
   function addArchiveCredit(title, role, name) {
     if (!archive.has(title)) archive.set(title, []);
     const credits = archive.get(title);
@@ -47,7 +64,17 @@
   (data.additionalWorks ?? []).forEach(work => {
     work.credits.forEach(credit => addArchiveCredit(work.title, credit.role, credit.name));
   });
-  $('#all-works-list').innerHTML = [...archive].map(([title, credits]) => `<li class="archive-work"><h3>${linkedWorkTitle(title)}</h3><ul class="archive-credits">${credits.map(credit => `<li>${escape(credit.role)}<span>${escape(credit.name)}</span></li>`).join('')}</ul></li>`).join('');
+  archive.forEach(credits => credits.sort(compareCredits));
+  const archiveGroups = new Map();
+  (data.archiveGroups ?? []).forEach(group => group.forEach(title => archiveGroups.set(title, group)));
+  const orderedArchive = new Map();
+  archive.forEach((credits, title) => {
+    const group = archiveGroups.get(title) ?? [title];
+    group.forEach(groupTitle => {
+      if (archive.has(groupTitle)) orderedArchive.set(groupTitle, archive.get(groupTitle));
+    });
+  });
+  $('#all-works-list').innerHTML = [...orderedArchive].map(([title, credits]) => `<li class="archive-work"><h3>${linkedWorkTitle(title)}</h3><ul class="archive-credits">${credits.map(credit => `<li>${escape(credit.role)}<span>${escape(credit.name)}</span></li>`).join('')}</ul></li>`).join('');
   $('#about-copy').textContent = data.site.about;
   $('.about .draft-label').hidden = !data.site.aboutDraft;
   const studioPhotos = data.site.studioPhotos ?? (data.site.studioPhoto ? [{ src: data.site.studioPhoto, alt: data.site.studioPhotoAlt, caption: '' }] : []);
@@ -191,7 +218,7 @@
     if (!dialog.open) lastFocus = document.activeElement;
     detailPaused = reducedMotion.matches;
     const title = data.workReferences?.[id] ?? w.title;
-    const credits = [...(profileWorkCredits.get(title) ?? []), ...(archive.get(title) ?? [])].filter((credit, i, all) => all.findIndex(c => c.role === credit.role && c.name === credit.name) === i);
+    const credits = [...(profileWorkCredits.get(title) ?? []), ...(archive.get(title) ?? [])].filter((credit, i, all) => all.findIndex(c => c.role === credit.role && c.name === credit.name) === i).sort(compareCredits);
     const youtubeUrl = data.workLinks?.[title];
     const youtubeId = youtubeUrl ? new URL(youtubeUrl).searchParams.get('v') : null;
     const youtubeEmbed = youtubeId && /^[A-Za-z0-9_-]{11}$/.test(youtubeId) ? `https://www.youtube-nocookie.com/embed/${youtubeId}` : null;

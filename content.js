@@ -32,9 +32,9 @@ window.STUDIO_CONTENT = {
   workLinks: {
     'テレビアニメ"うたごえはミルフィーユ"内ユニット "Parabola"「BRAIN HACK」': 'https://youtu.be/iGWu8mwkpJI',
     'スターダストプロモーション所属"MISS MERCY"「珈琲とバブルガム」': 'https://open.spotify.com/track/4bHEH1L78fxnkdp8JxADV3',
-    '"MISS MERCY"「珈琲とバブルガム。-dessert edition-」': 'https://open.spotify.com/track/1vzh1Dza74oMzadyBv0pfa',
-    '"MISS MERCY"「Gravity」': 'https://open.spotify.com/track/0ReRzGo3gzEzIrNqBUKZHj',
-    '"MISS MERCY"「Upside Down」': 'https://open.spotify.com/track/19ZSwACmP0pIm75l2HUhyl',
+    'スターダストプロモーション所属"MISS MERCY"「珈琲とバブルガム。-dessert edition-」': 'https://open.spotify.com/track/1vzh1Dza74oMzadyBv0pfa',
+    'スターダストプロモーション所属"MISS MERCY"「Gravity」': 'https://open.spotify.com/track/0ReRzGo3gzEzIrNqBUKZHj',
+    'スターダストプロモーション所属"MISS MERCY"「Upside Down」': 'https://open.spotify.com/track/19ZSwACmP0pIm75l2HUhyl',
     'KVGGLLV・ZERRY・Annie beatz "VODCA FLOW"': 'https://open.spotify.com/track/2ZNm7sMzTYrPEoL2JiydAL',
     '"WAWA"「TOUSHINDAI (feat.JAYLOX)」': 'https://open.spotify.com/track/7y79qn6rHXsrXiA5n55VY0',
     '"HiROU"「Y.S.O.M.G」': 'https://open.spotify.com/track/6DY7m4ZbcWYA66iMZa4KHp',
@@ -53,9 +53,9 @@ window.STUDIO_CONTENT = {
     '短編映画「ゆるり、どんどん、まわりみち」': 'https://www.youtube.com/watch?v=UcbopaLTgNQ',
     'おお阪 in da party 2': 'https://x.com/Quartz_Tea/status/2093315174803673227',
     'VS. 山之内厳駿 “全方位型”': 'https://vsvs.jp/events/genshun-yamanouchi-omniazimuth/',
-    'BitSummit Drift 2025': 'https://www.youtube.com/watch?v=ow7sV8tdWkw&t=13083s',
+    '京都市勧業館みやこめっせ「BitSummit Drift 2025」': 'https://www.youtube.com/watch?v=ow7sV8tdWkw&t=13083s',
     'CDs「DJs for anywhere 001」': 'https://x.com/ganmen1281/status/1936465249986920683',
-    'BitSummit Drift 2024': 'https://www.youtube.com/watch?v=N5t_Oreljh0'
+    '京都市勧業館みやこめっせ「BitSummit Drift 2024」': 'https://www.youtube.com/watch?v=N5t_Oreljh0'
   },
   // 動画なしでも掲載できる実績。個人サイトの記事本文で担当を確認したものです。
   additionalWorks: [
@@ -63,10 +63,23 @@ window.STUDIO_CONTENT = {
     { title: 'GALLERIA × 原口沙輔「Composite Sample Share 02 “After Party”」', credits: [{role: '機材協力', name: 'キタ'}] },
     { title: 'おお阪 in da party 2', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2026/08/27/ootuku2.html', credits: [{role: '配信ディレクター', name: '顔面ハプニング'}] },
     { title: 'VS. 山之内厳駿 “全方位型”', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2025/12/09/yamanouchi.html', credits: [{role: 'ビデオディレクター', name: '顔面ハプニング'}, {role: '機材協力', name: 'キタ'}] },
-    { title: 'BitSummit Drift 2025', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2025/07/15/bit.html', credits: [{role: '機材協力・配信事業補助', name: '顔面ハプニング'}] },
+    { title: '京都市勧業館みやこめっせ「BitSummit Drift 2025」', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2025/07/15/bit.html', credits: [{role: '機材協力・配信事業補助', name: '顔面ハプニング'}] },
     { title: 'CDs「DJs for anywhere 001」', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2025/06/20/djs.html', credits: [{role: '配信技術統括・スイッチャー', name: '顔面ハプニング'}, {role: '音声管理', name: 'Annie beatz'}] },
     { title: 'おお阪 in da party', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2025/05/28/ootuku.html', credits: [{role: '配信ディレクター', name: '顔面ハプニング'}] },
-    { title: 'BitSummit Drift 2024', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2024/07/18/bit2.html', credits: [{role: '配信事業アシスタント', name: '顔面ハプニング'}] }
+    { title: '京都市勧業館みやこめっせ「BitSummit Drift 2024」', sourceUrl: 'https://ganmen1281.github.io/携わったもの,映像/2024/07/18/bit2.html', credits: [{role: '配信事業補助', name: '顔面ハプニング'}] }
+  ],
+  archiveGroups: [
+    ['原口沙輔「祈りニ愛ヲ」 MV', 'ゆるり、どんどん、まわりみち'],
+    ['GALLERIA × 原口沙輔「Composite Sample Share 02 “After Party”」', 'GALLERIA × 原口沙輔「Composite Sample Share“After Party”」'],
+    [
+      '京都市勧業館みやこめっせ「BitSummit Drift 2026」',
+      '京都市勧業館みやこめっせ「BitSummit Drift 2025」',
+      '京都市勧業館みやこめっせ「BitSummit Drift 2024」',
+      'CDs「DJs for anywhere 002」',
+      'CDs「DJs for anywhere 001」'
+    ],
+    ['オーディオ・ヴィジュアルイベント「ozm_sis vol.4」', 'オーディオ・ヴィジュアルイベント「ozm_sis vol.2」'],
+    ['おお阪 in da party 2', 'おお阪 in da party']
   ],
   works: [
     { id: 'after-party02', title: 'After Party02', artist: null, video: 'assets/after-party02.mp4', poster: 'assets/after-party02.jpg', sourceLabel: 'kopi-_5.mp4', published: true, participation: 'メンバーの参加作品（制作名義・時期は確認中）', credits: [], note: '正式な作品情報と、実際の担当・担当者名義を確認しています。' },
@@ -119,13 +132,13 @@ window.STUDIO_CONTENT = {
       role: 'トラックメイカー / コンポーザー / 音声',
       draft: false,
       photo: 'assets/annie-beatz-icon-v2.png',
-      profile: 'ベースミュージック・ヒップホップ・ハイパーポップなどから影響を受け、ジャンルを横断する楽曲スタイルを得意としながら自身の名義での楽曲制作や、アーティストへの楽曲提供を行っている。\nある日突然現れた顔面ハプニングに銃口を突きつけられ、スタジオ顔面では主に番組や生配信での音声収録等の音周り全般を担当している。\n音楽を作り散らかしながら生きている。',
+      profile: 'ベースミュージック、ヒップホップ、ハイパーポップなどから影響を受け、ジャンルを横断する楽曲スタイルを得意としながら、自身の名義での楽曲制作や、アーティストへの楽曲提供を行うなどして、音楽を作り散らかしながら生きている。\nある日突然現れた顔面ハプニングに銃口を突きつけられ、スタジオ顔面では主に番組や生配信での音声収録等の音周り全般を担当している。',
       selected: [
         { title: 'テレビアニメ"うたごえはミルフィーユ"内ユニット "Parabola"「BRAIN HACK」', role: '作曲', archive: false },
         { title: 'スターダストプロモーション所属"MISS MERCY"「珈琲とバブルガム」', role: '作曲・編曲', archive: false },
-        { title: '"MISS MERCY"「珈琲とバブルガム。-dessert edition-」', role: '作曲・編曲', archive: false },
-        { title: '"MISS MERCY"「Gravity」', role: '作曲・編曲', archive: false },
-        { title: '"MISS MERCY"「Upside Down」', role: '作曲・編曲', archive: false },
+        { title: 'スターダストプロモーション所属"MISS MERCY"「珈琲とバブルガム。-dessert edition-」', role: '作曲・編曲', archive: false },
+        { title: 'スターダストプロモーション所属"MISS MERCY"「Gravity」', role: '作曲・編曲', archive: false },
+        { title: 'スターダストプロモーション所属"MISS MERCY"「Upside Down」', role: '作曲・編曲', archive: false },
         { title: 'KVGGLLV・ZERRY・Annie beatz "VODCA FLOW"', role: '作曲・編曲・ボーカルエディット', archive: false },
         { title: '"WAWA"「TOUSHINDAI (feat.JAYLOX)」', role: '作曲・編曲', archive: false },
         { title: '"HiROU"「Y.S.O.M.G」', role: 'REC・マスタリング・アレンジ担当', archive: false }
